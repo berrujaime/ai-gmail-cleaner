@@ -1,0 +1,31 @@
+# config.yaml
+gmail:
+  credentials_path: credentials/credentials.json
+  token_path: credentials/token.json
+  scopes:
+    - https://www.googleapis.com/auth/gmail.readonly
+    - https://www.googleapis.com/auth/gmail.modify
+
+ollama:
+  url_chat: http://localhost:11434/api/chat
+  url_generate: http://localhost:11434/api/generate
+  model: mistral
+
+rules:
+  newsletter_days: 15
+  risk_confidence_threshold: 0.7
+  enable_guardrails: false
+
+ui:
+  debounce_ms: 300
+  risk_row_bg: "#FFF4CC"
+
+performance:
+  batch_fetch_size: 100
+  max_parallel_fetchers: 1
+
+csv:
+  default_filename: gmail_cleaner_export.csv
+
+cache:
+  file: cache_classification.json

@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Virtual environments
+venv/
+.venv/
+
+# OS / Editors
+.DS_Store
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Env / secrets
+.env
+credentials/
+
+# App runtime data
+cache_classification.json
+cache_classification_*.json
+gmail_cleaner_export.csv
+gmail_cleaner_export_*.csv
+*.log
+
+# Node (just in case)
+node_modules/
+
+*.txt
+tests/test_app.py
